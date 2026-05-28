@@ -1,0 +1,11 @@
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\bin\Debug\CyberSecurityBotPart2.exe.config
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\bin\Debug\CyberSecurityBotPart2.exe
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\bin\Debug\CyberSecurityBotPart2.pdb
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\obj\Debug\CyberSecurityBotPart2.csproj.AssemblyReference.cache
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\obj\Debug\CyberSecurityBotPart2.MainForm.resources
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\obj\Debug\CyberSecurityBotPart2.Properties.Resources.resources
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\obj\Debug\CyberSecurityBotPart2.csproj.GenerateResource.cache
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\obj\Debug\CyberSecurityBotPart2.csproj.CoreCompileInputs.cache
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\obj\Debug\CyberSecurityBotPart2.exe
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\obj\Debug\CyberSecurityBotPart2.pdb
+C:\Users\shero\source\repos\CyberSecurityBotPart2\CyberSecurityBotPart2\bin\Debug\greeting.wav
